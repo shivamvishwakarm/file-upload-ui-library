@@ -21,7 +21,9 @@ export const Dropzone: Story = {
                 "radius": "md",
                 "borderStyle": "dashed",
                 "iconPlacement": "top"
-            }
+            },
+
+            "showList": true
         },
     },
 };

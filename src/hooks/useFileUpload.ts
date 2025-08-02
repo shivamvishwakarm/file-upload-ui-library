@@ -119,6 +119,7 @@ export const useFileUpload = ({
      */
     const handleClick = () => {
         fileInputRef.current?.click();
+        console.log("handleClick");
     };
 
     /**
